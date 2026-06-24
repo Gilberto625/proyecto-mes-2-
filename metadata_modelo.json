@@ -1,0 +1,21 @@
+{
+  "experimento": "HistGB [Sel]",
+  "r2_cv_medio": 0.9501,
+  "r2_cv_std": 0.0063,
+  "mae_cv_medio_ms": 1085.95,
+  "r2_test": 0.9474,
+  "mae_test_ms": 1061.01,
+  "n_samples_modelado": 80000,
+  "random_state": 42,
+  "kfold_splits": 7,
+  "features": [
+    "race_lap_mean_prev",
+    "prev_lap_milliseconds",
+    "lng",
+    "circuit_altitude_m",
+    "lat",
+    "year"
+  ],
+  "target": "target_milliseconds",
+  "descripcion": "Pipeline F1 — predicción de tiempos de vuelta en ms"
+}
